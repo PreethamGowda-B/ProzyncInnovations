@@ -120,7 +120,7 @@ The current package manifest contains lint and build scripts, not a dedicated au
 
 The application is designed for a Next.js-compatible hosting environment such as Vercel. Set the project root to `web/`, install from the lockfile, configure server-side Resend variables and deploy the Next.js build. Review domain/canonical metadata, mail sender verification and content accuracy before promotion.
 
-The company site is separate from the live application at [prozync.in](https://prozync.in). No specific deployment URL is asserted for this corporate-site repository.
+The [public Prozync Innovations website](https://prozyncinnovations.vercel.app) returned HTTP 200 during documentation review. This company site is separate from the SmartERP application at [prozync.in](https://prozync.in). The deployed commit and external enquiry/email delivery were not verified.
 
 ## Engineering boundaries
 
